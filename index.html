@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Med</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons (bi-* sınıfları kullanıldığı için ekledim) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #d8e8f9; /* Hafif mavi arka plan */
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: #7ab0c9; /* Açıkken mavi olsun */
+            color: rgb(5, 5, 5); /* Yazı siyah olsun */
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .accordion-button:focus {
+            box-shadow: none; /* Tıklanınca oluşan mavi çerçeveyi kaldırır */
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container mt-5">
+        
+        <h2 class="mb-4 text-center">Club Med'den Ultra Her Şey Dahil</h2>
+
+        <div class="accordion" id="anaAccordion">
+
+            <!-- PANEL 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#panel1"
+                            aria-expanded="true" aria-controls="panel1">
+                        Gurme Mutfak & Sınırsız Bar
+                    </button>
+                </h2>
+                <div id="panel1" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#anaAccordion">
+                    <div class="accordion-body">
+                        <strong>Club Med: Lezzet şölenleri için en basit yol.</strong>  
+                        <br><br>
+                        Tadın, keyfini çıkarın, paylaşın...
+                        Club Med'de, ister lezzet uzmanı olun ister damak zevkine düşkün bir deneyimci,
+                        Fransız yeteneklerin ipuçları ile usta şeflerin hazırladığı dünyanın dört bir köşesinden yorumlanan lezzetli yemeklerin tadına varabilirsiniz.
+                        <!-- Görsel: Dosya yoksa placeholder kullan -->
+                        <img src="clubmed.webp" onerror="this.src='https://via.placeholder.com/800x350.png?text=Club+Med+G%C3%B6rsel';" class="img-fluid rounded shadow mt-4 d-block mx-auto" alt="Club Med">
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANEL 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#panel2"
+                            aria-expanded="false" aria-controls="panel2">
+                        Spor & Aktivite
+                    </button>
+                </h2>
+                <div id="panel2" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#anaAccordion">
+                    <div class="accordion-body">
+                        <p><strong>Club Med, dünyanın en zengin spor akademisi.</strong> 
+                             <br><br>
+                        Başlangıcından bu yana Club Med deneyiminin merkezinde yer alan spor, başka hiçbir yerde olmadığı kadar burada yapılmaktadır. İster forma girmek isteyin, ister arkadaşlarınızla ve ailenizle özel anlar paylaşmak, ister sporunuza devam etmek isteyen bir uzman olun — padel, hava yogası ve daha fazlası sizi bekliyor.</p>
+                        <img src="clubmed2.webp" onerror="this.src='https://via.placeholder.com/800x350.png?text=Spor+%26+Aktiviteler';" class="img-fluid rounded shadow mt-4 m-3 d-block mx-auto" alt="Spor ve Aktivite">
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANEL 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#panel3"
+                            aria-expanded="false" aria-controls="panel3">
+                        Spa & Sağlıklı Yaşam
+                    </button>
+                </h2>
+                <div id="panel3" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#anaAccordion">
+                    <div class="accordion-body">
+                        <strong>Spa, kapalı-açık havuz, fitness ve ortak alanlar. 
+                            <br><br>
+                        </strong> The Spa, yalnızca otel misafirlerine değil, dışarıdan gelen misafirlerine de gün boyu hizmet veriyor. Geleneksel Türk hamamı ritüellerinden ilham alan imza bakımlar, kişiye özel terapiler ve zarif spa süitleriyle, bedeninizi ve ruhunuzu yenileyen ayrıcalıklı bir deneyim sizi bekliyor.
+                        <img src="clubmed3.jpg" onerror="this.src='https://via.placeholder.com/800x350.png?text=Spa+%26+Wellness';" class="img-fluid rounded shadow mt-4 d-block mx-auto " style="max-width: 350px; max-height: 600px;" alt="Spa ve Wellness">
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANEL 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFour">
+                    <button class="accordion-button collapsed" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#panel4"
+                            aria-expanded="false" aria-controls="panel4">
+                        Bize Ulaşın!
+                    </button>
+                </h2>
+                <div id="panel4" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#anaAccordion">
+                    <div class="accordion-body">
+                        Club Med Seyahat Deneyimi Tasarımcınıza ulaşın.
+                        <br><br>
+                        <div class="mb-3">
+                            <a href="tel:+902125555555" class="d-flex align-items-center text-decoration-none p-3 rounded shadow-sm" style="background-color: #fff; border-left: 5px solid #0d6efd;">
+                                <i class="bi bi-telephone-fill fs-4 me-3 text-primary"></i>
+                                <div>
+                                    <small class="text-muted d-block">Müşteri Hizmetleri</small>
+                                    <span class="fs-5 fw-bold text-dark">+90 (212) 555 55 55</span>
+                                </div>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://www.clubmed.com.tr" target="_blank" rel="noopener" class="d-flex align-items-center text-decoration-none p-3 rounded shadow-sm" style="background-color: #fff; border-left: 5px solid #198754;">
+                                <i class="bi bi-globe fs-4 me-3 text-success"></i>
+                                <div>
+                                    <small class="text-muted d-block">Web Sitemiz</small>
+                                    <span class="fs-5 fw-bold text-dark">www.clubmed.com.tr</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- /accordion -->
+    </div> <!-- /container -->
+
+    <!-- Bootstrap JS Bundle (Popper dahil) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
